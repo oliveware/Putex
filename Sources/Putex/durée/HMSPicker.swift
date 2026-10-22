@@ -7,14 +7,14 @@
 
 import SwiftUI
 
-struct HMSPicker : View {
+public struct HMSPicker : View {
     @Binding var hms:HMS
    // let range24 = 0...23
    //let range60 = 0...59
     
     var todo: () -> Void
     
-    init(_ hms:Binding<HMS>,_ todo: @escaping () -> Void) {
+   public init(_ hms:Binding<HMS>,_ todo: @escaping () -> Void) {
         _hms = hms
         self.todo = todo
     }
@@ -50,7 +50,7 @@ struct HMSPicker : View {
         todo()
     }
     
-    var body: some View {
+    public var body: some View {
         HStack{
             Stepper {Text(hms.bourre("h"))}
             onIncrement: {inc24()} onDecrement: {dec24()}
