@@ -6,7 +6,7 @@
 //
 import SwiftUI
 
-struct OptionalUrl : View {
+public struct OptionalUrl : View {
     @Binding var url: String?
     @State var string = ""
     
