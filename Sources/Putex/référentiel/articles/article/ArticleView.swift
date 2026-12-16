@@ -32,9 +32,9 @@ struct ArticleView: View {
     }
 }
 
-import Fichiers
+
 struct ArticlePreview: View {
-  //  var fichier = Fichier("dodata", "test", .json)
+  
     @State var article : Article
     var ref : Articleref
     @State private var erreur: String?

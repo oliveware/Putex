@@ -5,9 +5,8 @@
 //  Created by Herve Crespel on 02/11/2024.
 //
 import SwiftUI
-import Fichiers
+
 public struct Territoire : Codable, Identifiable {
-    public static var cache = Asyncache<Territoire>()
 
     public var id:Int
     var lid:LID?

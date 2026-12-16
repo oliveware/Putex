@@ -4,7 +4,6 @@
 //
 //  Created by Herve Crespel on 01/11/2024.
 //
-import Fichiers
 
 /*let continents = """
 {"sept" : [

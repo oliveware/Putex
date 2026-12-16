@@ -9,7 +9,6 @@
 import Foundation
 
 import Taxionomy
-import Fichiers
 
 public struct Articleref: Codable {
     

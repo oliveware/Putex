@@ -6,7 +6,7 @@
 //
 import SwiftUI
 
-struct OptionUrl : View {
+struct OptionalUrl : View {
     @Binding var url: String?
     @State var string = ""
     
@@ -60,7 +60,7 @@ struct OptionUrl : View {
     }
 }
 
-struct OptionUrlPreview: View {
+struct OptionalUrlPreview: View {
     @State var url: String?
     private var prompt:String
     
@@ -70,7 +70,7 @@ struct OptionUrlPreview: View {
     
     var body:some View {
         VStack {
-            OptionUrl(prompt, $url)
+            OptionalUrl(prompt, $url)
             if let imagurl = url {
                 WebPrepicture(url:imagurl)
             }
@@ -80,7 +80,7 @@ struct OptionUrlPreview: View {
 
 #Preview {
     VStack {
-        OptionUrlPreview("une image")
+        OptionalUrlPreview("une image")
             .frame(width:400, height:400)
             .padding(10)
        

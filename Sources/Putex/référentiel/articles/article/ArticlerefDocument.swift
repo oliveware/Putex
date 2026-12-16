@@ -7,7 +7,6 @@
 
 import SwiftUI
 import UniformTypeIdentifiers
-import Fichiers
 
 extension UTType {
     static var jsonArticle: UTType {
