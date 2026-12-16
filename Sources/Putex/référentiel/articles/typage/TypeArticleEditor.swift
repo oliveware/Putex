@@ -67,7 +67,7 @@ public struct TypeArticleEditor : View {
                 TextField("description", text:$type.label).padding()
                 ScrollView {
                     HStack {
-                        OptionUrl("une illustration", $type.imagurl)
+                        OptionalUrl("une illustration", $type.imagurl)
                         if let image = type.imagurl, let url = URL(string: image) {
                             WebPicture(url)
                                 .frame(width:200, height:200)
@@ -98,7 +98,7 @@ public struct TypeArticleEditor : View {
                     }
                 }.frame(minWidth:600, minHeight:200).padding()
                 HStack {
-                    OptionUrl("une page web", $type.url)
+                    OptionalUrl("une page web", $type.url)
                     if let webpage = type.url, let url = URL(string: webpage) {
                         Button(action:{ pageon = true })
                         {Image(systemName: "arrow.down")}

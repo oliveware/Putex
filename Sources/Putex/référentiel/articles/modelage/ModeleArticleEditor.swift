@@ -28,7 +28,7 @@ struct ModeleArticleEditor : View {
             
             // illustration/
             HStack{
-                OptionUrl("illustration", $modele.imagurl)
+                OptionalUrl("illustration", $modele.imagurl)
                 if let image = modele.imagurl, let url = URL(string: image) {
                     WebPicture(url)
                         .frame(width:200, height:200)
@@ -36,7 +36,7 @@ struct ModeleArticleEditor : View {
             }.frame(alignment:.leading)
             
             HStack {
-                OptionUrl("page web", $modele.url)
+                OptionalUrl("page web", $modele.url)
                 if let webpage = modele.url, let url = URL(string: webpage) {
                     Button(action:{ pageon = true })
                     {Image(systemName: "arrow.down")}
